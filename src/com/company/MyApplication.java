@@ -74,6 +74,14 @@ public class MyApplication {
         return userInputScanner.nextLine();
     }
 
+    private int parseIntegerFromUserInput(String rawInputText) {
+        try {
+            return Integer.parseInt(rawInputText.trim());
+        } catch (NumberFormatException badFormatException) {
+            return -1;
+        }
+    }
+
     private void handleProfessorSubmenu() {
         System.out.println("\n--- Professor Menu ---");
         System.out.println("1. View all professors");
@@ -116,7 +124,11 @@ public class MyApplication {
     private void executeViewProfessorById() {
         System.out.print("Enter professor ID: ");
         final String professorIdInputText = readUserStringInput();
-        final int parsedProfessorIdentifier = Integer.parseInt(professorIdInputText);
+        final int parsedProfessorIdentifier = parseIntegerFromUserInput(professorIdInputText);
+        if (parsedProfessorIdentifier < 0) {
+            System.out.println("Invalid ID entered.");
+            return;
+        }
         final String professorLookupResult = professorOperationsController.getProfessorById(parsedProfessorIdentifier);
         System.out.println(professorLookupResult);
     }
@@ -202,7 +214,11 @@ public class MyApplication {
     private void executeViewSubjectById() {
         System.out.print("Enter subject ID: ");
         final String subjectIdInputText = readUserStringInput();
-        final int parsedSubjectIdentifier = Integer.parseInt(subjectIdInputText);
+        final int parsedSubjectIdentifier = parseIntegerFromUserInput(subjectIdInputText);
+        if (parsedSubjectIdentifier < 0) {
+            System.out.println("Invalid ID entered.");
+            return;
+        }
         final String subjectLookupResult = subjectOperationsController.getSubjectById(parsedSubjectIdentifier);
         System.out.println(subjectLookupResult);
     }
@@ -286,7 +302,11 @@ public class MyApplication {
     private void executeViewAssignmentById() {
         System.out.print("Enter assignment ID: ");
         final String assignmentIdInputText = readUserStringInput();
-        final int parsedAssignmentIdentifier = Integer.parseInt(assignmentIdInputText);
+        final int parsedAssignmentIdentifier = parseIntegerFromUserInput(assignmentIdInputText);
+        if (parsedAssignmentIdentifier < 0) {
+            System.out.println("Invalid ID entered.");
+            return;
+        }
         final String assignmentLookupResult = assignmentOperationsController.getAssignmentById(parsedAssignmentIdentifier);
         System.out.println(assignmentLookupResult);
     }
