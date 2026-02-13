@@ -1,9 +1,3 @@
-package com.company;
-
-import com.company.controllers.interfaces.IAssignmentController;
-import com.company.controllers.interfaces.IProfessorController;
-import com.company.controllers.interfaces.ISubjectController;
-
 import java.util.InputMismatchException;
 import java.util.Scanner;
 

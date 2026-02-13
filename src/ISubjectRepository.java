@@ -1,7 +1,3 @@
-package com.company.repositories.interfaces;
-
-import com.company.models.Subject;
-
 import java.util.List;
 
 public interface ISubjectRepository {

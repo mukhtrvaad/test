@@ -1,9 +1,3 @@
-package com.company.repositories;
-
-import com.company.data.interfaces.IDB;
-import com.company.models.Subject;
-import com.company.repositories.interfaces.ISubjectRepository;
-
 import java.sql.*;
 import java.util.ArrayList;
 import java.util.List;

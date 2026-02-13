@@ -1,9 +1,3 @@
-package com.company.controllers;
-
-import com.company.controllers.interfaces.ISubjectController;
-import com.company.models.Subject;
-import com.company.repositories.interfaces.ISubjectRepository;
-
 import java.util.List;
 
 public class SubjectController implements ISubjectController {

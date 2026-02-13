@@ -1,5 +1,3 @@
-package com.company.models;
-
 public class Professor {
     private int professorUniqueIdentifier;
     private String professorFamilyName;

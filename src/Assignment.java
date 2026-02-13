@@ -1,5 +1,3 @@
-package com.company.models;
-
 public class Assignment {
     private int assignmentUniqueIdentifier;
     private int assignedProfessorIdentifier;

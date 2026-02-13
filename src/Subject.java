@@ -1,5 +1,3 @@
-package com.company.models;
-
 public class Subject {
     private int subjectUniqueIdentifier;
     private String subjectFullTitle;

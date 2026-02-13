@@ -1,7 +1,3 @@
-package com.company.repositories.interfaces;
-
-import com.company.models.Assignment;
-
 import java.util.List;
 
 public interface IAssignmentRepository {

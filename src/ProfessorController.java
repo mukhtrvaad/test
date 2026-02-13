@@ -1,9 +1,3 @@
-package com.company.controllers;
-
-import com.company.controllers.interfaces.IProfessorController;
-import com.company.models.Professor;
-import com.company.repositories.interfaces.IProfessorRepository;
-
 import java.util.List;
 
 public class ProfessorController implements IProfessorController {
