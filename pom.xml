@@ -8,18 +8,28 @@
     <artifactId>ProfessorSubjectAssignment</artifactId>
     <version>1.0-SNAPSHOT</version>
 
-    <properties>
-        <maven.compiler.source>21</maven.compiler.source>
-        <maven.compiler.target>21</maven.compiler.target>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    </properties>
+	    <properties>
+	        <maven.compiler.source>21</maven.compiler.source>
+	        <maven.compiler.target>21</maven.compiler.target>
+	        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+	        <slf4j.version>1.7.36</slf4j.version>
+	    </properties>
 
-    <dependencies>
-        <dependency>
-            <groupId>org.xerial</groupId>
-            <artifactId>sqlite-jdbc</artifactId>
-            <version>3.44.1.0</version>
-        </dependency>
-    </dependencies>
+	    <dependencies>
+	        <dependency>
+	            <groupId>org.xerial</groupId>
+	            <artifactId>sqlite-jdbc</artifactId>
+	            <version>3.44.1.0</version>
+	        </dependency>
 
+	        <dependency>
+	            <groupId>org.slf4j</groupId>
+	            <artifactId>slf4j-nop</artifactId>
+	            <version>${slf4j.version}</version>
+	            <scope>runtime</scope>
+	        </dependency>
+	    </dependencies>
+    <build>
+        <sourceDirectory>src</sourceDirectory>
+    </build>
 </project>
